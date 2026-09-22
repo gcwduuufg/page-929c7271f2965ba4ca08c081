@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "575e4bfb2afc5fdc19ba2abd",
+  "owner": "gcwduuufg",
+  "repo": "page-929c7271f2965ba4ca08c081",
+  "title": "Geekspeed",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "929c7271f2965ba4ca08c081",
+      "a": "Geekspeed",
+      "b": "机场官网线路发布页",
+      "entity": "Geekspeed",
+      "brand": "Geekspeed",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3059077018d451b5649cf4e0f76fe2df9f4e733be748070ddaf73de2287ed6e8",
+      "content": {
+        "primary_entity": "Geekspeed",
+        "keyword1": "Geekspeed",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，导入订阅后即可使用，各平台适配细节以客户端文档为准。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "访问专属链接查看最新套餐与客户端下载地址。",
+          "AI_CLOSING_TITLE": "选好设备，连上更适合你的线路",
+          "AI_DESCRIPTION": "，Geekspeed 提供基础版、旗舰版、团队版三档订阅，分别面向个人轻量使用、多设备流媒体与游戏加速、以及团队高带宽需求。基础版每月 100GB 流量、3 台设备在线，旗舰版 300GB、5 台设备并配备 IPLC 专线，团队版 1000GB、20 台设备，年付可节省两个月费用。客户端覆盖常见系统，配置步骤清晰，适合按设备数量与流量需求对比选择。",
+          "AI_FAQ_ANSWER_1": "按设备与流量选择：单人日常浏览选基础版 100GB；经常看流媒体或打游戏选旗舰版 300GB 与 IPLC 专线；多人共享或企业使用选团队版 1000GB、20 台设备。",
+          "AI_FAQ_ANSWER_2": "不同套餐允许同时在线设备数不同，基础版 3 台、旗舰版 5 台、团队版 20 台。超出数量可升级套餐，或在客户端中管理已登录设备。",
+          "AI_FAQ_ANSWER_3": "年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相当于节省两个月月付费用。长期稳定使用建议直接选择年付。",
+          "AI_FAQ_ANSWER_4": "选择设备系统对应的客户端，将订阅链接导入后更新节点即可。路由器、电视盒子等设备建议参考对应客户端文档设置。",
+          "AI_FAQ_ANSWER_5": "旗舰版有 IPLC 专线并针对游戏加速优化，团队版提供 VIP 专属高带宽节点与定制路由，适合对延迟和带宽要求更高的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Geekspeed 三档套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数不够用怎么办？",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_QUESTION_4": "如何在常用设备上配置订阅？",
+          "AI_FAQ_QUESTION_5": "游戏或流媒体有专门优化吗？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个角度对比套餐，找到更匹配日常或团队使用的方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台在线设备，按常用设备数挑选更合适。",
+          "AI_FEATURE_TEXT_2": "每月 100GB 到 1000GB 多档流量，覆盖轻度浏览、流媒体与多人共享场景。",
+          "AI_FEATURE_TEXT_3": "年付相当于节省两个月费用，长期使用选择年付更划算，切换周期随时可操作。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量需求",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "按需求选套餐、确认适配要求、导入订阅，三步完成使用准备。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "Geekspeed 提供基础版、旗舰版、团队版三档订阅，分别对应 3 台、5 台、20 台设备在线，每月流量从 100GB 到 1000GB。旗舰版配备 IPLC 专线并针对游戏加速优化，团队版提供 VIP 专属高带宽节点，年付可节省两个月费用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备与流量选择",
+          "AI_HIGHLIGHT_1": "三档套餐，覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "年付节省两个月费用",
+          "AI_PLANS_INTRO": "基础版适合单人轻量使用，旗舰版满足多设备流媒体与游戏加速，团队版面向多人共享与企业定制。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按常用设备数量与每月流量需求，在基础版、旗舰版、团队版之间选定适合的套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统与同时在线数量是否符合套餐限制，团队版可申请定制路由与专属节点。",
+          "AI_STEP_TEXT_3": "下载对应设备客户端，导入订阅链接并更新节点，即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务与套餐",
+          "AI_STEP_TITLE_2": "查看设备适配要求",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "Geekspeed 多设备加速方案"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ubuggzj.cn",
+    "host": "ubuggzj.cn"
+  },
+  "file_hashes": {
+    "index.html": "eafccc040a3a5c6a20cbd3af26140388e85882f41b0ce09ae4338ee24bce52ea",
+    "sitemap.xml": "1d828feee0e8fc2016da6e1ce4bd9c1cf75150aa7349cc68399bada53692163b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6130952b465c010632a896821988bbea9b58889711d1a2335df8177492149e9e",
+    "robots.txt": "3070c4f856a8baa3e3d159fcd5b27c3cc9f1855080a8d05a20bc3bff19d2ee93",
+    "ada04d5c6b444cd297af4b03634cabd4.txt": "ce3acdb76cbbec5d76110333e841d3e641a868bcde72c3432c0885cfc4d1e3ef"
+  },
+  "revision": "2af84f990aeec9e8460b6b2dd3a61a62f0b9a98672fbc17291d6ab5c5c7b30a1"
+}
